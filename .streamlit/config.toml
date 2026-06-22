@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+primaryColor = "#CC6543"          # Anthropic's signature terracotta accent
+backgroundColor = "#FBF9F6"       # Elegant warm cream canvas
+secondaryBackgroundColor = "#F3EFE9" # Muted tint for sidebars, inputs, and cards
+textColor = "#191919"              # Deep charcoal for premium readability
+font = "serif"                     # Editorial serif font to match Claude's identity
+
+[theme.sidebar]
+backgroundColor = "#F3EFE9"
+secondaryBackgroundColor = "#EAE3D8"

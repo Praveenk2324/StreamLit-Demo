@@ -1,6 +1,11 @@
-def main():
-    print("Hello from streamlit!")
+import streamlit as st
+
+st.title('User Info')
 
 
-if __name__ == "__main__":
-    main()
+with st.form(key='user_info'):
+    name = st.text_input('Enter your name:')
+    age = st.number_input('Enter your age:',min_value=1, max_value=100)
+
+    print(name, age)
+    st.form_submit_button()
